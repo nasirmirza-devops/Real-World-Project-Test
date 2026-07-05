@@ -1,0 +1,10 @@
+name: Build and Deploy
+
+# Yahan hum GitHub ko bata rahe hain ki jab bhi main branch par push ho, tab pipeline chalani hai
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
